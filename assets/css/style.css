@@ -283,7 +283,7 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 @media (max-width: 991.98px) { .page-first { padding-top: 120px; } }
 
 /* ---------- Page hub certifications ---------- */
-.back-link { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 18px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.back-link { display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 18px; font-size: 14px; font-weight: 500; color: var(--muted); }
 .back-link:hover { color: var(--accent-2); }
 .hub-desc { font-style: normal; color: var(--muted); font-size: 14px; }
 .home-card .btn { pointer-events: none; }
@@ -296,3 +296,26 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 .projects-grid .project-card { width: 100%; }
 @media (max-width: 991.98px) { .projects-grid > .project-item { flex-basis: calc((100% - 24px) / 2); max-width: calc((100% - 24px) / 2); } }
 @media (max-width: 575.98px) { .projects-grid > .project-item { flex-basis: 100%; max-width: 100%; } }
+
+/* ---------- OpenClassrooms ---------- */
+.oc-card { display: flex; align-items: center; gap: 20px; width: 100%; padding: 18px; text-align: left; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); cursor: pointer; transition: border-color .3s, box-shadow .3s, transform .3s; }
+.oc-card:hover, .oc-card:focus-visible { border-color: var(--accent); box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+.oc-thumb { flex: 0 0 auto; display: grid; place-items: center; width: 96px; height: 96px; border-radius: 14px; font-size: 40px; color: #fff; background: linear-gradient(135deg, #5b21b6, #8b5cf6); }
+.oc-info { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1; }
+.oc-cat { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-2); }
+.oc-title { font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
+.oc-date { font-size: 13px; color: var(--muted); }
+.oc-status { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+.oc-status.done { color: var(--accent-2); }
+.oc-ring { width: 20px; height: 20px; border-radius: 50%; background: conic-gradient(var(--accent-2) calc(var(--p) * 1%), rgba(255, 255, 255, .15) 0); -webkit-mask: radial-gradient(circle, transparent 5px, #000 6px); mask: radial-gradient(circle, transparent 5px, #000 6px); }
+.oc-more { flex: 0 0 auto; align-self: flex-end; font-size: 13px; font-weight: 600; color: var(--accent-text); white-space: nowrap; }
+@media (max-width: 575.98px) { .oc-card { flex-wrap: wrap; } .oc-thumb { width: 72px; height: 72px; font-size: 30px; } .oc-more { width: 100%; text-align: right; } }
+.oc-modal { z-index: 2000; }
+.modal-backdrop { z-index: 1999; }
+.oc-modal .modal-content { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+.oc-modal .modal-header { align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--line); }
+.oc-modal .modal-title { font-size: 1.35rem; font-weight: 700; margin: 6px 0 0; }
+.oc-modal .modal-body h3 { font-size: 1rem; font-weight: 700; margin: 20px 0 10px; color: #fff; }
+.oc-modal-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-bottom: 14px; }
+.oc-points { padding-left: 20px; margin: 0; color: rgba(241, 238, 252, .85); }
+.oc-points li { margin-bottom: 6px; }
