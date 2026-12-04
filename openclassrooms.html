@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenClassrooms – Peter Chesneau | Portfolio BTS SIO SLAM</title>
+  <meta name="description" content="Cours OpenClassrooms suivis par Peter Chesneau : Figma et JavaScript.">
+  <meta name="theme-color" content="#060409">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body id="top" data-page="openclassrooms">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-mark">PC</span> Peter Chesneau</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link active" href="certifications.html" aria-current="page">Certifications</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenu">
+
+    <!-- ============ OPENCLASSROOMS ============ -->
+    <section id="openclassrooms" class="section page-first">
+      <div class="container">
+        <div class="section-head reveal">
+          <a class="back-link" href="certifications.html"><i class="bi bi-arrow-left"></i> Retour aux certifications</a>
+          <span class="eyebrow">Formation en ligne</span>
+          <h1>OpenClassrooms</h1>
+          <p>Mes cours suivis sur OpenClassrooms. Cliquez sur un cours pour découvrir la formation.</p>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-6 reveal" style="--d:0ms">
+            <button type="button" class="oc-card" data-bs-toggle="modal" data-bs-target="#modal-figma">
+              <span class="oc-thumb"><i class="bi bi-vector-pen"></i></span>
+              <span class="oc-info">
+                <span class="oc-cat">Développement</span>
+                <span class="oc-title">Créez une maquette web avec Figma</span>
+                <span class="oc-status done"><i class="bi bi-check-circle-fill"></i> Cours terminé !</span>
+                <span class="oc-date">Démarré le : 20 janv. 2026</span>
+              </span>
+              <span class="oc-more">Voir la formation <i class="bi bi-chevron-right"></i></span>
+            </button>
+          </div>
+          <div class="col-lg-6 reveal" style="--d:80ms">
+            <button type="button" class="oc-card" data-bs-toggle="modal" data-bs-target="#modal-js">
+              <span class="oc-thumb"><i class="bi bi-filetype-js"></i></span>
+              <span class="oc-info">
+                <span class="oc-cat">Développement</span>
+                <span class="oc-title">Apprenez à programmer avec JavaScript</span>
+                <span class="oc-status"><span class="oc-ring" style="--p:19"></span> 19&nbsp;% de progression</span>
+                <span class="oc-date">Démarré le : 10 mars 2026</span>
+              </span>
+              <span class="oc-more">Voir la formation <i class="bi bi-chevron-right"></i></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade oc-modal" id="modal-figma" tabindex="-1" aria-labelledby="modal-figma-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <span class="oc-cat">OpenClassrooms · Développement</span>
+              <h2 class="modal-title" id="modal-figma-title">Créez une maquette web avec Figma</h2>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+          </div>
+          <div class="modal-body">
+            <div class="oc-modal-meta"><span class="oc-status done"><i class="bi bi-check-circle-fill"></i> Cours terminé !</span><span class="oc-date">Démarré le : 20 janv. 2026</span></div>
+            <p>Cours d’initiation à la conception de maquettes web avec Figma, l’outil de design d’interface collaboratif. Il permet de passer d’une idée à une maquette claire, prête à être transmise à un développeur.</p>
+            <h3>Au programme</h3>
+            <ul class="oc-points"><li>Prendre en main l’interface de Figma : cadres, formes, textes, calques</li><li>Structurer une page avec des grilles et des mises en page adaptatives</li><li>Créer des composants réutilisables et des styles (couleurs, typographies)</li><li>Passer d’un wireframe à une maquette haute fidélité</li><li>Prototyper des interactions entre les écrans</li><li>Partager et collaborer sur une maquette</li></ul>
+            <ul class="tags mt-3"><li>Figma</li><li>Maquette</li><li>UI / UX</li><li>Prototypage</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade oc-modal" id="modal-js" tabindex="-1" aria-labelledby="modal-js-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <span class="oc-cat">OpenClassrooms · Développement</span>
+              <h2 class="modal-title" id="modal-js-title">Apprenez à programmer avec JavaScript</h2>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+          </div>
+          <div class="modal-body">
+            <div class="oc-modal-meta"><span class="oc-status"><span class="oc-ring" style="--p:19"></span> 19&nbsp;% de progression</span><span class="oc-date">Démarré le : 10 mars 2026</span></div>
+            <p>Cours d’apprentissage de la programmation avec JavaScript, le langage du web. Il couvre les bases du langage puis la manipulation d’une page web depuis le code.</p>
+            <h3>Au programme</h3>
+            <ul class="oc-points"><li>Variables, types de données et opérateurs</li><li>Conditions et boucles</li><li>Fonctions, tableaux et objets</li><li>Manipulation de la page web avec le DOM</li><li>Gestion des événements (clics, formulaires…)</li></ul>
+            <ul class="tags mt-3"><li>JavaScript</li><li>DOM</li><li>Algorithmique</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Peter Chesneau · BTS SIO option SLAM · Lycée Carcouët</span>
+      <a href="#top">Retour en haut <i class="bi bi-arrow-up-short"></i></a>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Retour en haut"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
