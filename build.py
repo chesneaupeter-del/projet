@@ -41,16 +41,28 @@ PAGES = [
     ("certifications", "certifications.html", "Certifications",
      "Certifications – Peter Chesneau | Portfolio BTS SIO SLAM",
      "Certifications et salles TryHackMe validées par Peter Chesneau."),
+    ("tryhackme", "tryhackme.html", "TryHackMe",
+     "TryHackMe – Peter Chesneau | Portfolio BTS SIO SLAM",
+     "Certifications et salles TryHackMe validées par Peter Chesneau."),
+    ("unity", "unity.html", "Unity",
+     "Jeu Unity – Peter Chesneau | Portfolio BTS SIO SLAM",
+     "Jeu vidéo réalisé avec Unity dans le cadre du BTS SIO option SLAM."),
     ("contact", "contact.html", "Contact",
      "Contact – Peter Chesneau | Portfolio BTS SIO SLAM",
      "Contacter Peter Chesneau : email, téléphone et CV."),
 ]
 CTA_ID = "contact"  # page affichée comme bouton à droite du menu
 
+# Pages absentes du menu : id -> id de la page du menu à mettre en surbrillance
+HIDDEN = {"tryhackme": "certifications", "unity": "certifications"}
+
 
 def build_header(active):
     items = []
+    active = HIDDEN.get(active, active)
     for pid, file, label, *_ in PAGES:
+        if pid in HIDDEN:
+            continue
         if pid == CTA_ID:
             cls = "btn btn-nav active" if pid == active else "btn btn-nav"
             items.append(f'            <li class="nav-item ms-lg-3"><a class="{cls}" href="{file}">{label}</a></li>')
