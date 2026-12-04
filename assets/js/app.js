@@ -34,17 +34,6 @@
     }
   }));
 
-  /* ---------- Scrollspy ---------- */
-  const links = $$('.navbar .nav-link');
-  const sections = links.map(l => $(l.getAttribute("href"))).filter(Boolean);
-  const spy = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id));
-    });
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  sections.forEach(s => spy.observe(s));
-
   /* ---------- Apparition au défilement ---------- */
   const reveals = $$(".reveal");
   if ("IntersectionObserver" in window && !reduceMotion) {
