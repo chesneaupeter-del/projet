@@ -288,3 +288,11 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 .hub-desc { font-style: normal; color: var(--muted); font-size: 14px; }
 .home-card .btn { pointer-events: none; }
 .contact-card .btn-main { color: #fff; font-size: 15px; text-transform: none; letter-spacing: 0; }
+
+/* ---------- Grille des projets (3 colonnes, lignes centrées) ---------- */
+.projects-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.projects-grid > .project-item { flex: 0 0 calc((100% - 48px) / 3); max-width: calc((100% - 48px) / 3); display: flex; }
+.projects-grid > .project-item.is-hidden { display: none; }
+.projects-grid .project-card { width: 100%; }
+@media (max-width: 991.98px) { .projects-grid > .project-item { flex-basis: calc((100% - 24px) / 2); max-width: calc((100% - 24px) / 2); } }
+@media (max-width: 575.98px) { .projects-grid > .project-item { flex-basis: 100%; max-width: 100%; } }
