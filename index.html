@@ -16,33 +16,32 @@
   <link href="assets/css/style.css" rel="stylesheet">
   <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-  <a class="skip-link" href="#accueil">Aller au contenu</a>
+<body id="top" data-page="accueil">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   <!-- ============ NAVIGATION ============ -->
   <header class="site-header">
     <nav class="navbar navbar-expand-lg navbar-dark">
       <div class="container">
-        <a class="navbar-brand" href="#accueil"><span class="brand-mark">PC</span> Peter Chesneau</a>
+        <a class="navbar-brand" href="index.html"><span class="brand-mark">PC</span> Peter Chesneau</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav ms-auto align-items-lg-center">
-            <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
-            <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
-            <li class="nav-item"><a class="nav-link" href="#parcours">Parcours</a></li>
-            <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
-            <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
-            <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
-            <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="contact.html">Contact</a></li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
-
-  <main>
+  <main id="contenu">
 
     <!-- ============ ACCUEIL ============ -->
     <section id="accueil" class="hero">
@@ -55,7 +54,7 @@
             <p class="hero-role reveal" style="--d:160ms">Étudiant en BTS SIO – <span id="typed" data-items="Développement web en PHP|Applications en C#|Création de jeux avec Unity|Bases de données SQL">Développement web en PHP</span><span class="caret" aria-hidden="true"></span></p>
             <p class="hero-lead reveal" style="--d:240ms">Étudiant en 2<sup>e</sup> année de BTS Services Informatiques aux Organisations, option Solutions Logicielles et Applications Métiers, au lycée Carcouët.</p>
             <div class="hero-actions reveal" style="--d:320ms">
-              <a href="#projets" class="btn btn-main"><i class="bi bi-grid-1x2"></i> Voir mes projets</a>
+              <a href="projets.html" class="btn btn-main"><i class="bi bi-grid-1x2"></i> Voir mes projets</a>
               <a href="assets/img/CV Peter Chesneau.pdf" download class="btn btn-ghost"><i class="bi bi-download"></i> Télécharger mon CV</a>
             </div>
           </div>
@@ -70,399 +69,33 @@
           </div>
         </div>
       </div>
-      <a href="#apropos" class="scroll-hint" aria-label="Descendre"><i class="bi bi-chevron-double-down"></i></a>
+      <a href="#decouvrir" class="scroll-hint" aria-label="Descendre"><i class="bi bi-chevron-double-down"></i></a>
     </section>
 
-    <!-- ============ À PROPOS ============ -->
-    <section id="apropos" class="section">
+    <!-- ============ DÉCOUVRIR ============ -->
+    <section id="decouvrir" class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">À propos</span>
-          <h2>Qui suis-je&nbsp;?</h2>
+          <span class="eyebrow">Explorer</span>
+          <h2>Découvrir mon portfolio</h2>
+          <p>Choisissez une rubrique pour en savoir plus sur mon parcours.</p>
         </div>
         <div class="row gy-4">
-          <div class="col-lg-7 reveal">
-            <p class="lead-text">J’ai choisi cette formation parce que je me suis toujours demandé comment fonctionne un jeu vidéo et, plus largement, comment fonctionne un ordinateur.</p>
-            <p>Je suis actuellement en deuxième année de BTS SIO option SLAM au lycée Carcouët. J’y développe des applications web et logicielles, et j’ai complété ma formation par plusieurs stages : électronique industrielle, maintenance informatique, puis développement et outils bureautiques.</p>
-            <ul class="qualities">
-              <li><i class="bi bi-lightning-charge"></i> Motivé</li>
-              <li><i class="bi bi-people"></i> Sociable</li>
-              <li><i class="bi bi-compass"></i> Autonome</li>
-              <li><i class="bi bi-arrows-angle-expand"></i> Flexible</li>
-            </ul>
-          </div>
-          <div class="col-lg-5 reveal" style="--d:120ms">
-            <div class="info-card">
-              <div class="info-row"><i class="bi bi-mortarboard"></i><div><span>Formation</span><strong>BTS SIO option SLAM · 2027</strong></div></div>
-              <div class="info-row"><i class="bi bi-building"></i><div><span>Établissement</span><strong>Lycée Carcouët</strong></div></div>
-              <div class="info-row"><i class="bi bi-geo-alt"></i><div><span>Localisation</span><strong>Divatte-sur-Loire</strong></div></div>
-              <div class="info-row"><i class="bi bi-envelope"></i><div><span>Email</span><strong><a href="mailto:chesneaupeter@gmail.com">chesneaupeter@gmail.com</a></strong></div></div>
-              <div class="info-row"><i class="bi bi-telephone"></i><div><span>Téléphone</span><strong><a href="tel:+33785163496">07 85 16 34 96</a></strong></div></div>
-            </div>
-          </div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:0ms"><a class="contact-card tilt home-card" href="apropos.html"><i class="bi bi-person"></i><span>À propos</span><strong>Mes motivations, mes qualités et mes coordonnées.</strong></a></div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:70ms"><a class="contact-card tilt home-card" href="parcours.html"><i class="bi bi-mortarboard"></i><span>Parcours</span><strong>Formation et stages : Carcouët, SNCF, Thales, APLIX.</strong></a></div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:140ms"><a class="contact-card tilt home-card" href="competences.html"><i class="bi bi-bar-chart-line"></i><span>Compétences</span><strong>PHP, SQL, C#, Unity, UML, SharePoint…</strong></a></div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:210ms"><a class="contact-card tilt home-card" href="projets.html"><i class="bi bi-grid-1x2"></i><span>Projets</span><strong>Réalisations en formation et en stage.</strong></a></div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:280ms"><a class="contact-card tilt home-card" href="certifications.html"><i class="bi bi-shield-check"></i><span>Certifications</span><strong>Mes salles TryHackMe et le badge First Four.</strong></a></div>
+          <div class="col-lg-4 col-md-6 reveal" style="--d:350ms"><a class="contact-card tilt home-card" href="contact.html"><i class="bi bi-envelope-at"></i><span>Contact</span><strong>Email, téléphone et téléchargement du CV.</strong></a></div>
         </div>
       </div>
     </section>
-
-    <!-- ============ PARCOURS ============ -->
-    <section id="parcours" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Parcours</span>
-          <h2>Formation et expériences</h2>
-          <p>Mon cursus et les stages qui ont construit mes compétences.</p>
-        </div>
-        <div class="row gy-5">
-          <div class="col-lg-6">
-            <h3 class="col-title reveal"><i class="bi bi-mortarboard-fill"></i> Formation</h3>
-            <div class="timeline">
-              <article class="t-item reveal">
-                <span class="t-date">2025 – 2027</span>
-                <h4>BTS Services Informatiques aux Organisations</h4>
-                <p class="t-place">Lycée Carcouët · Option SLAM</p>
-                <ul>
-                  <li>Création d’un jeu avec Unity</li>
-                  <li>Site de gestion d’un club de vélo en PHP</li>
-                  <li>Site de gestion de club en PHP orienté objet</li>
-                </ul>
-              </article>
-              <article class="t-item reveal" style="--d:100ms">
-                <span class="t-date">Diplômé en 2025</span>
-                <h4>Baccalauréat Professionnel Systèmes Numériques</h4>
-                <p class="t-place">Lycée François Arago · Option RISC</p>
-                <p><span class="badge-soft">Mention Bien</span></p>
-              </article>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="col-title reveal"><i class="bi bi-briefcase-fill"></i> Expériences professionnelles</h3>
-            <div class="timeline">
-              <article class="t-item reveal">
-                <span class="t-date">Mai – juin 2026</span>
-                <h4>Stagiaire en développement</h4>
-                <p class="t-place">SNCF Loire Océan</p>
-                <ul>
-                  <li>Réalisation d’un site Intranet SharePoint</li>
-                  <li>Réalisation d’un projet Excel avec Power Query</li>
-                </ul>
-              </article>
-              <article class="t-item reveal" style="--d:100ms">
-                <span class="t-date">2022 – 2023</span>
-                <h4>Stagiaire en développement</h4>
-                <p class="t-place">Thales SIX</p>
-                <ul>
-                  <li>Modélisation d’une carte de pilotage avec KiCad</li>
-                  <li>Installation d’un banc d’essai pour systèmes électroniques</li>
-                  <li>Programmation d’une caméra Cognex pour des tests automatisés</li>
-                </ul>
-              </article>
-              <article class="t-item reveal" style="--d:200ms">
-                <span class="t-date">2022 – 2023</span>
-                <h4>Stagiaire en maintenance</h4>
-                <p class="t-place">APLIX</p>
-                <ul>
-                  <li>Maintenance informatique et résolution de pannes</li>
-                  <li>Création et gestion de machines virtuelles</li>
-                  <li>Support technique aux utilisateurs sur divers systèmes</li>
-                </ul>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ COMPÉTENCES ============ -->
-    <section id="competences" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Compétences</span>
-          <h2>Ce que je sais faire</h2>
-        </div>
-        <div class="row gy-4">
-          <div class="col-lg-5 reveal">
-            <div class="skill-card">
-              <h3><i class="bi bi-bar-chart-line"></i> Langages principaux</h3>
-              <div class="skill"><div class="skill-top"><span>SQL</span><span>80&nbsp;%</span></div><div class="bar"><span data-level="80"></span></div></div>
-              <div class="skill"><div class="skill-top"><span>PHP</span><span>75&nbsp;%</span></div><div class="bar"><span data-level="75"></span></div></div>
-              <div class="skill"><div class="skill-top"><span>C#</span><span>60&nbsp;%</span></div><div class="bar"><span data-level="60"></span></div></div>
-              <p class="skill-note">Niveau estimé par mes soins.</p>
-            </div>
-          </div>
-          <div class="col-lg-7">
-            <div class="row gy-4">
-              <div class="col-md-6 reveal" style="--d:60ms"><div class="cat-card tilt"><i class="bi bi-code-slash"></i><h4>Développement</h4><ul class="tags"><li>PHP orienté objet</li><li>C#</li><li>SQL</li><li>Unity</li></ul></div></div>
-              <div class="col-md-6 reveal" style="--d:120ms"><div class="cat-card tilt"><i class="bi bi-diagram-2"></i><h4>Conception</h4><ul class="tags"><li>MERISE</li><li>UML</li></ul></div></div>
-              <div class="col-md-6 reveal" style="--d:180ms"><div class="cat-card tilt"><i class="bi bi-table"></i><h4>Données &amp; collaboratif</h4><ul class="tags"><li>Power Query</li><li>Excel</li><li>SharePoint</li></ul></div></div>
-              <div class="col-md-6 reveal" style="--d:240ms"><div class="cat-card tilt"><i class="bi bi-motherboard"></i><h4>Systèmes &amp; électronique</h4><ul class="tags"><li>Machines virtuelles</li><li>Maintenance</li><li>KiCad</li><li>Caméra Cognex</li></ul></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROJETS ============ -->
-    <section id="projets" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Réalisations</span>
-          <h2>Mes projets</h2>
-          <p>Projets réalisés en formation et lors de mes stages.</p>
-        </div>
-        <div class="filter-bar reveal" data-target="#projectGrid" role="group" aria-label="Filtrer les projets">
-          <button class="active" data-filter="all">Tous</button>
-          <button data-filter="dev">Formation</button>
-          <button data-filter="stage">Stages</button>
-        </div>
-        <div class="row gy-4" id="projectGrid">
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="dev" style="--d:0ms">
-            <article class="project-card tilt">
-              <div class="project-visual dev"><i class="bi bi-controller"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">BTS SIO · SLAM</span>
-                <h3>Jeu vidéo avec Unity</h3>
-                <p>Création d’un jeu vidéo avec le moteur Unity, dans le cadre de la formation.</p>
-                <ul class="tags"><li>Unity</li><li>C#</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="dev" style="--d:80ms">
-            <article class="project-card tilt">
-              <div class="project-visual dev"><i class="bi bi-bicycle"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">BTS SIO · SLAM</span>
-                <h3>Site de gestion d’un club de vélo</h3>
-                <p>Site web de gestion d’un club de vélo développé en PHP « classique » (procédural).</p>
-                <ul class="tags"><li>PHP</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="dev" style="--d:160ms">
-            <article class="project-card tilt">
-              <div class="project-visual dev"><i class="bi bi-diagram-3"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">BTS SIO · SLAM</span>
-                <h3>Site de gestion de club en PHP objet</h3>
-                <p>Développement d’un site de gestion de club en PHP orienté objet.</p>
-                <ul class="tags"><li>PHP objet</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="stage" style="--d:0ms">
-            <article class="project-card tilt">
-              <div class="project-visual stage"><i class="bi bi-microsoft-teams"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">Stage · SNCF Loire Océan · mai – juin 2026</span>
-                <h3>Site Intranet SharePoint</h3>
-                <p>Réalisation d’un site Intranet avec SharePoint.</p>
-                <ul class="tags"><li>SharePoint</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="stage" style="--d:80ms">
-            <article class="project-card tilt">
-              <div class="project-visual stage"><i class="bi bi-file-earmark-spreadsheet"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">Stage · SNCF Loire Océan · mai – juin 2026</span>
-                <h3>Projet Excel avec Power Query</h3>
-                <p>Réalisation d’un projet Excel utilisant Power Query.</p>
-                <ul class="tags"><li>Excel</li><li>Power Query</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-          <div class="col-lg-4 col-md-6 filter-item reveal" data-cat="stage" style="--d:160ms">
-            <article class="project-card tilt">
-              <div class="project-visual stage"><i class="bi bi-cpu"></i></div>
-              <div class="project-body">
-                <span class="project-ctx">Stage · Thales SIX · 2022 – 2023</span>
-                <h3>Carte de pilotage et banc d’essai</h3>
-                <p>Modélisation d’une carte de pilotage avec KiCad, installation d’un banc d’essai pour systèmes électroniques et programmation d’une caméra Cognex pour des tests automatisés.</p>
-                <ul class="tags"><li>KiCad</li><li>Cognex</li></ul>
-                <!-- Pour ajouter un lien : <a class="project-link" href="URL"><i class="bi bi-github"></i> Voir le code</a> -->
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CERTIFICATIONS ============ -->
-    <section id="certifications" class="section section-dark">
-      <div class="cert-bg" aria-hidden="true"></div>
-      <div class="container position-relative">
-        <div class="section-head reveal">
-          <span class="eyebrow light">Cybersécurité</span>
-          <h2>Certifications</h2>
-          <p>Mon parcours d’apprentissage sur la plateforme TryHackMe.</p>
-        </div>
-
-        <div class="row gy-4 align-items-stretch cert-summary">
-          <div class="col-lg-4 reveal">
-            <div class="cert-badge-card">
-              <div class="cert-badge-ring"><img src="assets/img/certifications/badge-first-four.png" alt="Badge First Four" width="78" height="80"></div>
-              <div><span class="kicker">Badge obtenu</span><h3>First Four</h3></div>
-            </div>
-          </div>
-          <div class="col-lg-8 reveal" style="--d:100ms">
-            <div class="row g-3 cert-stats">
-              <div class="col-3 col-sm-3"><div class="cert-stat"><span class="cert-count" data-target="all">0</span><p>Salles</p></div></div>
-              <div class="col-3"><div class="cert-stat easy"><span class="cert-count" data-target="easy">0</span><p>Easy</p></div></div>
-              <div class="col-3"><div class="cert-stat medium"><span class="cert-count" data-target="medium">0</span><p>Medium</p></div></div>
-              <div class="col-3"><div class="cert-stat hard"><span class="cert-count" data-target="hard">0</span><p>Hard</p></div></div>
-            </div>
-            <p class="cert-total">Durée estimée cumulée : <strong><span class="cert-count" data-target="minutes">0</span> min</strong></p>
-          </div>
-        </div>
-
-        <h3 class="cert-subtitle reveal">Challenges réalisés</h3>
-        <div class="filter-bar on-dark reveal" data-target="#certGrid" role="group" aria-label="Filtrer par difficulté">
-          <button class="active" data-filter="all">Toutes</button>
-          <button data-filter="easy">Easy</button>
-          <button data-filter="medium">Medium</button>
-          <button data-filter="hard">Hard</button>
-        </div>
-        <div class="row gy-4" id="certGrid">
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="45" style="--d:0ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/intro-cyber.png" alt="Icône de la salle Intro to Cyber…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 45 min</span></div>
-                <h4>Intro to Cyber…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="15" style="--d:70ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/fools-mate.png" alt="Icône de la salle Fools Mate" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 15 min</span></div>
-                <h4>Fools Mate</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="15" style="--d:140ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/search-skills.png" alt="Icône de la salle Search Skills" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 15 min</span></div>
-                <h4>Search Skills</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="medium" data-minutes="60" style="--d:210ms">
-            <article class="cert-card level-medium tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/cache-me-outside.png" alt="Icône de la salle Cache Me Outside" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Medium</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Cache Me Outside</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="15" style="--d:0ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/offensive-security.png" alt="Icône de la salle Offensive Securi…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 15 min</span></div>
-                <h4>Offensive Securi…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="60" style="--d:70ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/threat-hunting.png" alt="Icône de la salle Threat Hunting:…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Threat Hunting:…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="medium" data-minutes="60" style="--d:140ms">
-            <article class="cert-card level-medium tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/key-artifacts.png" alt="Icône de la salle Key Artifacts fo…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Medium</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Key Artifacts fo…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="hard" data-minutes="60" style="--d:210ms">
-            <article class="cert-card level-hard tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/management.png" alt="Icône de la salle Management…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Hard</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Management…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="15" style="--d:0ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/linux.png" alt="Icône de la salle Linux…" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 15 min</span></div>
-                <h4>Linux…</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="easy" data-minutes="60" style="--d:70ms">
-            <article class="cert-card level-easy tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/cold-boot.png" alt="Icône de la salle Cold Boot" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Easy</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Cold Boot</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-          <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cert-item reveal" data-cat="medium" data-minutes="60" style="--d:140ms">
-            <article class="cert-card level-medium tilt">
-              <div class="cert-thumb"><img src="assets/img/certifications/phantom-fob.png" alt="Icône de la salle Phantom Fob" loading="lazy" width="200" height="150"></div>
-              <div class="cert-body">
-                <div class="cert-meta"><span class="cert-level">Medium</span><span class="cert-time"><i class="bi bi-clock"></i> 60 min</span></div>
-                <h4>Phantom Fob</h4>
-                <span class="cert-done"><i class="bi bi-check-circle-fill"></i> Terminée</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Contact</span>
-          <h2>Échangeons</h2>
-          <p>Une question sur mon parcours ou mes projets&nbsp;? N’hésitez pas à me contacter.</p>
-        </div>
-        <div class="row gy-4 justify-content-center">
-          <div class="col-md-4 reveal"><a class="contact-card tilt" href="mailto:chesneaupeter@gmail.com"><i class="bi bi-envelope-at"></i><span>Email</span><strong>chesneaupeter@gmail.com</strong></a></div>
-          <div class="col-md-4 reveal" style="--d:80ms"><a class="contact-card tilt" href="tel:+33785163496"><i class="bi bi-telephone"></i><span>Téléphone</span><strong>07 85 16 34 96</strong></a></div>
-          <div class="col-md-4 reveal" style="--d:160ms"><a class="contact-card tilt" href="assets/img/CV Peter Chesneau.pdf" download><i class="bi bi-file-earmark-person"></i><span>Curriculum vitae</span><strong>Télécharger le CV (PDF)</strong></a></div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
       <span>© 2026 Peter Chesneau · BTS SIO option SLAM · Lycée Carcouët</span>
-      <a href="#accueil">Retour en haut <i class="bi bi-arrow-up-short"></i></a>
+      <a href="#top">Retour en haut <i class="bi bi-arrow-up-short"></i></a>
     </div>
   </footer>
 
