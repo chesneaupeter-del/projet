@@ -281,3 +281,10 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 .btn-nav.active { box-shadow: 0 0 0 2px rgba(255, 255, 255, .35); }
 .home-card { height: 100%; }
 @media (max-width: 991.98px) { .page-first { padding-top: 120px; } }
+
+/* ---------- Page hub certifications ---------- */
+.back-link { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 18px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.back-link:hover { color: var(--accent-2); }
+.hub-desc { font-style: normal; color: var(--muted); font-size: 14px; }
+.home-card .btn { pointer-events: none; }
+.contact-card .btn-main { color: #fff; font-size: 15px; text-transform: none; letter-spacing: 0; }
