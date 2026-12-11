@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet Excel avec Power Query – Peter Chesneau | Portfolio BTS SIO SLAM</title>
+  <meta name="description" content="Projet de stage : gestion des heures syndicales avec formulaires, Excel et Power Query chez SNCF Voyageurs Loire Océan.">
+  <meta name="theme-color" content="#060409">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body id="top" data-page="projet-powerquery">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-mark">PC</span> Peter Chesneau</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link active" href="projets.html" aria-current="page">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenu">
+
+    <!-- ============ PROJET : EXCEL AVEC POWER QUERY ============ -->
+    <style>
+      /* Bande vidéo seule, sans voile de couleur (prioritaire sur style.css) */
+      #projet-powerquery.sncf-hero { background-image: none !important; background-color: #cfe3ea; }
+      #projet-powerquery.sncf-hero::before { display: none !important; content: none !important; }
+      #projet-powerquery .sncf-video { z-index: 0; object-position: center 82%; }
+      #projet-powerquery h1, #projet-powerquery p { text-shadow: 0 2px 4px rgba(0, 0, 0, .75), 0 0 22px rgba(0, 0, 0, .55); }
+      #projet-powerquery .sncf-back { text-shadow: 0 1px 4px rgba(0, 0, 0, .8); }
+      @media (prefers-reduced-motion: reduce) { #projet-powerquery.sncf-hero { background-image: url("assets/video/band-roll-poster.jpg") !important; background-size: cover; background-position: center 82%; } }
+    </style>
+
+    <section id="projet-powerquery" class="sncf-hero">
+      <video class="sncf-video" autoplay muted loop playsinline preload="auto" poster="assets/video/band-roll-poster.jpg" aria-hidden="true">
+        <source src="assets/video/band-roll.mp4" type="video/mp4">
+      </video>
+      <div class="container">
+        <a class="back-link sncf-back" href="projets.html"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
+        <span class="sncf-eyebrow">Stage · SNCF Voyageurs Loire Océan · mai – juin 2026</span>
+        <h1>Projet Excel avec Power Query</h1>
+        <p>Gestion des heures syndicales : des formulaires pour déposer les demandes et des classeurs Excel, utilisant Power Query, pour effectuer les calculs.</p>
+      </div>
+    </section>
+
+    <section class="sncf-section">
+      <div class="container">
+
+        <div class="row gy-4 sncf-facts">
+          <div class="col-md-4 reveal"><div class="sncf-tile"><i class="bi bi-building"></i><h2>Contexte</h2><p>Stage de BTS SIO option SLAM au sein de SNCF Voyageurs Loire Océan, autour de la page SharePoint « Gestion des heures syndicales ».</p></div></div>
+          <div class="col-md-4 reveal" style="--d:80ms"><div class="sncf-tile"><i class="bi bi-diagram-3"></i><h2>Principe</h2><p>Chaque bulle de la page mène vers un formulaire. Les demandes sont ensuite traitées dans un classeur Excel qui effectue les calculs.</p></div></div>
+          <div class="col-md-4 reveal" style="--d:160ms"><div class="sncf-tile"><i class="bi bi-file-earmark-spreadsheet"></i><h2>Outils</h2><p>Excel et Power Query pour les calculs, un formulaire pour la saisie, SharePoint pour la page d’accueil du dispositif.</p></div></div>
+        </div>
+
+        <h2 class="sncf-title reveal">Comment ça fonctionne</h2>
+        <p class="sncf-lead reveal">Un parcours en trois étapes, le même pour chaque bulle.</p>
+        <div class="sncf-steps reveal">
+          <div class="sncf-step"><i class="bi bi-chat-square-text"></i><strong>1. La bulle</strong><span>L’agent choisit son profil sur la page SharePoint.</span></div>
+          <i class="bi bi-arrow-right sncf-arrow"></i>
+          <div class="sncf-step"><i class="bi bi-ui-checks"></i><strong>2. Le formulaire</strong><span>Il remplit le formulaire de sa demande.</span></div>
+          <i class="bi bi-arrow-right sncf-arrow"></i>
+          <div class="sncf-step"><i class="bi bi-calculator"></i><strong>3. L’Excel</strong><span>Un classeur Excel effectue les calculs (Power Query).</span></div>
+        </div>
+
+        <div class="row align-items-center gy-4 sncf-shot reveal" style="margin-top:70px">
+          <div class="col-lg-7">
+            <a class="sncf-frame" href="assets/img/powerquery/gestion-heures-syndicales.jpg" target="_blank" rel="noopener" aria-label="Agrandir : page Gestion des heures syndicales">
+              <span class="sncf-frame-bar"><i></i><i></i><i></i></span>
+              <img src="assets/img/powerquery/gestion-heures-syndicales.jpg" alt="Page SharePoint Gestion des heures syndicales avec quatre bulles : Titulaire au CSE, Délégué Syndical, Gestionnaire et CFESES" loading="lazy">
+            </a>
+          </div>
+          <div class="col-lg-5">
+            <span class="sncf-tag">Page SharePoint</span>
+            <h3>Gestion des heures syndicales</h3>
+            <p>La page présente quatre bulles, une par profil. Chacune mène vers le formulaire adapté, puis vers l’Excel qui sert aux calculs.</p>
+            <ul class="sncf-list">
+              <li><strong>Titulaire au CSE</strong> : demande d’absence via le compteur</li>
+              <li><strong>Délégué Syndical</strong> : demande d’absence via le compteur de l’organisation syndicale</li>
+              <li><strong>Gestionnaire</strong> : suivi et validation des demandes, absences hors compteur</li>
+              <li><strong>CFESES</strong> : congé de formation économique, sociale, environnementale et syndicale</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sncf-notice reveal">
+          <i class="bi bi-lock-fill"></i>
+          <div>
+            <h2>Informations confidentielles</h2>
+            <p>Ce projet repose sur des données internes de l’entreprise. Pour cette raison, je ne peux pas montrer plus d’informations : les formulaires, les classeurs Excel et les requêtes Power Query ne sont pas présentés ici.</p>
+          </div>
+        </div>
+
+        <div class="sncf-end reveal">
+          <ul class="tags justify-content-center"><li>Excel</li><li>Power Query</li><li>Formulaire</li><li>SharePoint</li></ul>
+          <a class="btn btn-main mt-4" href="projets.html"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Peter Chesneau · BTS SIO option SLAM · Lycée Carcouët</span>
+      <a href="#top">Retour en haut <i class="bi bi-arrow-up-short"></i></a>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Retour en haut"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
