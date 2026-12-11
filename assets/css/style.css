@@ -380,3 +380,16 @@ body[data-page="projet-intranet"] .site-header { background: rgba(8, 6, 15, .94)
 .sncf-hero h1, .sncf-hero p { text-shadow: 0 2px 4px rgba(0, 0, 0, .75), 0 0 22px rgba(0, 0, 0, .55); }
 .sncf-back { text-shadow: 0 1px 4px rgba(0, 0, 0, .8); }
 @media (prefers-reduced-motion: reduce) { .sncf-hero { background-image: url("../video/band-roll-poster.jpg"); background-size: cover; background-position: center 82%; } }
+
+/* ---------- Projet Power Query : étapes + avis de confidentialité ---------- */
+.sncf-steps { display: flex; align-items: stretch; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.sncf-step { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1 1 200px; max-width: 260px; padding: 22px 18px; text-align: center; background: #fff; border-radius: 14px; border-bottom: 5px solid #00977a; box-shadow: 0 8px 26px rgba(10, 26, 140, .08); }
+.sncf-step > i { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 6px; border-radius: 50%; font-size: 24px; color: #fff; background: linear-gradient(135deg, #00977a, #35e88c); }
+.sncf-step strong { color: #0a1a8c; font-size: 1.05rem; }
+.sncf-step span { color: #3b4a63; font-size: 14.5px; }
+.sncf-arrow { align-self: center; font-size: 26px; color: #00977a; }
+@media (max-width: 767.98px) { .sncf-arrow { transform: rotate(90deg); flex-basis: 100%; text-align: center; } }
+.sncf-notice { display: flex; gap: 18px; align-items: flex-start; margin: 10px 0 56px; padding: 24px 26px; background: #fff7f9; border: 1px solid #ecc3cf; border-left: 6px solid #9b1d44; border-radius: 12px; }
+.sncf-notice > i { flex: 0 0 auto; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; font-size: 21px; color: #fff; background: #9b1d44; }
+.sncf-notice h2 { margin: 0 0 6px; font-size: 1.15rem; font-weight: 700; color: #9b1d44; }
+.sncf-notice p { margin: 0; color: #3b4a63; }
