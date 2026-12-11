@@ -373,3 +373,10 @@ body[data-page="projet-intranet"] .site-header { background: rgba(8, 6, 15, .94)
 .sncf-hero h1, .sncf-hero p { text-shadow: 0 2px 14px rgba(0, 40, 32, .45); }
 @media (max-width: 991.98px) { .sncf-hero::before { background: rgba(0, 120, 98, .84); } }
 @media (prefers-reduced-motion: reduce) { .sncf-video { display: none; } .sncf-hero { background-image: linear-gradient(rgba(0, 120, 98, .84), rgba(0, 120, 98, .84)), url("../video/band-roll-poster.jpg"); background-size: cover; background-position: center 72%; } .sncf-hero::before { display: none; } }
+
+/* Vidéo seule, sans voile vert */
+.sncf-hero::before { display: none; }
+.sncf-hero { background-image: none; background-color: #cfe3ea; }
+.sncf-hero h1, .sncf-hero p { text-shadow: 0 2px 4px rgba(0, 0, 0, .75), 0 0 22px rgba(0, 0, 0, .55); }
+.sncf-back { text-shadow: 0 1px 4px rgba(0, 0, 0, .8); }
+@media (prefers-reduced-motion: reduce) { .sncf-hero { background-image: url("../video/band-roll-poster.jpg"); background-size: cover; background-position: center 82%; } }
