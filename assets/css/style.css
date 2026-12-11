@@ -324,3 +324,9 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 
 .oc-modal-img { flex: 0 0 auto; width: 72px; height: 72px; object-fit: cover; object-position: center top; border-radius: 12px; border: 2px solid rgba(139, 92, 246, .55); }
 .oc-modal .modal-header > div { flex: 1; }
+
+/* ---------- Certification Pix ---------- */
+.pix-thumb { display: grid; place-items: center; background: #fff; border-color: #fbbf24; }
+.pix-badge { display: block; width: 84px; height: 94px; }
+.pix-attestation { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.oc-modal a { color: var(--accent-text); text-decoration: underline; }
