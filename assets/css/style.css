@@ -330,3 +330,38 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
 .pix-badge { display: block; width: 84px; height: 94px; }
 .pix-attestation { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 .oc-modal a { color: var(--accent-text); text-decoration: underline; }
+
+/* ---------- Projet Intranet : ambiance SNCF Voyageurs Loire Océan ---------- */
+.sncf-hero { position: relative; overflow: hidden; padding: 150px 0 70px; color: #fff; text-align: center; background: linear-gradient(90deg, #35e88c 0 13%, #b9ffc9 13% 24%, #00977a 24% 100%); }
+.sncf-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 6px; background: linear-gradient(90deg, #0a1a8c, #9b1d44); }
+.sncf-hero .container { position: relative; z-index: 1; max-width: 860px; }
+.sncf-hero h1 { margin: 12px 0 14px; font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 800; color: #fff; }
+.sncf-hero p { margin: 0 auto; max-width: 640px; font-size: 1.05rem; color: rgba(255, 255, 255, .92); }
+.sncf-eyebrow { display: inline-block; padding: 6px 16px; border-radius: 50px; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #00977a; background: #fff; }
+.sncf-back { color: #fff; }
+.sncf-back:hover { color: #0a1a8c; }
+.sncf-section { padding: 70px 0 90px; color: #14213d; background: #f3f8f6; }
+.sncf-tile { height: 100%; padding: 26px; background: #fff; border-radius: 14px; border-top: 5px solid #00977a; box-shadow: 0 8px 26px rgba(10, 26, 140, .08); }
+.sncf-tile i { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 14px; border-radius: 12px; font-size: 22px; color: #fff; background: linear-gradient(135deg, #00977a, #35e88c); }
+.sncf-tile h2 { margin: 0 0 8px; font-size: 1.15rem; font-weight: 700; color: #0a1a8c; }
+.sncf-tile p { margin: 0; color: #3b4a63; }
+.sncf-title { margin: 80px 0 6px; text-align: center; font-size: clamp(1.6rem, 3.5vw, 2.1rem); font-weight: 800; color: #0a1a8c; }
+.sncf-lead { text-align: center; color: #5b6b82; margin-bottom: 40px; }
+.sncf-shot { margin-bottom: 64px; }
+.sncf-shot h3 { margin: 10px 0 12px; font-size: 1.55rem; font-weight: 800; color: #0a1a8c; }
+.sncf-shot p { color: #3b4a63; }
+.sncf-tag { display: inline-block; padding: 4px 14px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: #9b1d44; }
+.sncf-list { padding: 0; margin: 16px 0 0; list-style: none; }
+.sncf-list li { position: relative; padding: 6px 0 6px 28px; color: #14213d; font-weight: 500; }
+.sncf-list li::before { content: "\F26A"; font-family: "bootstrap-icons"; position: absolute; left: 0; top: 6px; color: #00977a; }
+.sncf-frame { display: block; overflow: hidden; background: #fff; border: 1px solid #d5e2dd; border-radius: 12px; box-shadow: 0 18px 44px rgba(10, 26, 140, .16); transition: transform .35s ease, box-shadow .35s ease; }
+.sncf-frame:hover { transform: translateY(-5px); box-shadow: 0 26px 56px rgba(10, 26, 140, .24); }
+.sncf-frame-bar { display: flex; gap: 6px; padding: 9px 12px; background: #e9efed; }
+.sncf-frame-bar i { width: 10px; height: 10px; border-radius: 50%; background: #c3d0cb; }
+.sncf-frame img { display: block; width: 100%; height: auto; }
+.sncf-end { text-align: center; margin-top: 20px; }
+.sncf-section .tags li { color: #0a1a8c; background: rgba(0, 151, 122, .12); }
+.sncf-section .btn-main { color: #fff; }
+body[data-page="projet-intranet"] .site-header { background: rgba(8, 6, 15, .94); backdrop-filter: blur(10px); }
+.sncf-hero { padding-top: 130px; }
+.sncf-eyebrow { margin-top: 6px; }
